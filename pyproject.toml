@@ -1,0 +1,12 @@
+[project]
+name = "pronina-ad"
+version = "1.0.0"
+description = "Лабораторная работа 6: Введение в FastAPI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "pydantic",
+    "pydantic-settings",
+    "uvicorn",
+]
